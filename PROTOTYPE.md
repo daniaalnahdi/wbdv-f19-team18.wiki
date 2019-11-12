@@ -15,4 +15,4 @@ The details page will include the name of the recipe, a photo, prep time, cook t
 EXAMPLE QUERIES AND EXPECTED RESULTS:
 * "Kale" will yield recipes for "Kale Soup", "Sauteed Kale", etc.
 * "Carrot cake" will yield recipes for "Six Layer Carrot Cake", "Raw Carrot Cake", etc.
-* "Beed" will yield recipes for "Beef Roast", "Beef Chili", etc.
+* "Beef" will yield recipes for "Beef Roast", "Beef Chili", etc.
