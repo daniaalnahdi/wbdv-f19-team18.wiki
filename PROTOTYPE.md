@@ -1,4 +1,4 @@
-App https://wbdv-generic-server.herokuapp.com/
+App: https://wbdv-f19-team18.herokuapp.com/
 
 API:
 The Spoonacular API includes data on many recipes and contains lots of information on them, such as the type of meal, calories, dietary restrictions, recipe instructions, and more. It also contains photos and external links to the recipes.
